@@ -1,0 +1,6 @@
+--create counter
+
+--create functions 
+    --increase counter
+    --deacrese counter
+    --display counter value

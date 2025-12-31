@@ -1,0 +1,74 @@
+/* Main container */
+.container {
+  width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  border: 1px solid #000000;
+  border-radius: 10px;
+  background-color: #000000;
+}
+
+/* Heading */
+.container h1 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Input field */
+input[type="text"] {
+  width: 90%;
+  padding: 8px;
+  font-size: 16px;
+  border: 1px solid #1a1111;
+  border-radius: 5px;
+}
+
+/* Add button */
+button {
+  padding: 8px 15px;
+  margin-top: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  background-color: #007bff;
+  color: rgb(0, 255, 255);
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+/* Task list */
+.list {
+  margin-top: 20px;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background-color: #007bff;
+  color: rgb(0, 0, 0);
+}
+
+td,
+th {
+  padding: 8px;
+  text-align: center;
+}
+
+/* Delete button */
+td button {
+  background-color: #dc3545;
+}
+
+/* Checkbox */
+input[type="checkbox"] {
+  transform: scale(1.2);
+}
